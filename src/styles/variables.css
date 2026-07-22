@@ -1,0 +1,38 @@
+:root {
+  --color-primary: #062768;
+  --color-primary-dark: #001d55;
+  --color-secondary: #f45b0b;
+  --color-accent: #f8b714;
+  --color-success: #08792f;
+  --color-purple: #672b91;
+  --color-teal: #078b91;
+  --color-danger: #d83527;
+  --color-text-primary: #10254f;
+  --color-background: #f7fbff;
+  --color-surface: #ffffff;
+  --color-border: #c8d7e8;
+
+  --font-primary: Inter, Arial, sans-serif;
+  --font-display: Oswald, "Arial Narrow", Inter, sans-serif;
+  --header-height: 76px;
+  --container-width: 1280px;
+  --section-spacing: 40px;
+  --radius-small: 7px;
+  --radius-medium: 12px;
+  --radius-large: 24px;
+  --shadow-small: 0 5px 14px #f45b0b35;
+  --shadow-medium: 0 10px 30px #0627680d;
+  --shadow-large: 0 18px 45px #001d5530;
+
+  /* Backward-compatible aliases used by the existing visual styles. */
+  --navy: var(--color-primary);
+  --navy2: var(--color-primary-dark);
+  --orange: var(--color-secondary);
+  --gold: var(--color-accent);
+  --green: var(--color-success);
+  --purple: var(--color-purple);
+  --teal: var(--color-teal);
+  --red: var(--color-danger);
+  --ink: var(--color-text-primary);
+  --pale: #f4f9ff;
+}

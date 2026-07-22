@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.DS_Store
+
+# Obsolete inaccessible folders left by the pre-refactor layout.
+# Current source and assets live under src/assets/images, src/context,
+# and src/pages/Home/sections.
+/src/assets/hero/
+/src/assets/illustrations/
+/src/assets/join/
+/src/components/sections/
+/src/i18n/

@@ -135,63 +135,60 @@ const phrases = {
 };
 const more = {
   mr: {
-    "TOPIQ Talent Test is not just a 100-day challenge—it is a long-term mission to transform the way students learn, compete and grow.":
-      "TOPIQ टॅलेंट टेस्ट हे केवळ १०० दिवसांचे आव्हान नाही—विद्यार्थ्यांच्या शिकण्याची, स्पर्धेची आणि प्रगतीची पद्धत बदलण्याचे हे दीर्घकालीन ध्येय आहे.",
-    "Our vision is to build a technology-driven education ecosystem that recognizes talent, encourages continuous learning and prepares students for future academic and competitive success.":
-      "प्रतिभेला ओळख देणारी, सातत्यपूर्ण शिक्षणाला प्रोत्साहन देणारी आणि विद्यार्थ्यांना भविष्यातील यशासाठी तयार करणारी तंत्रज्ञान-आधारित शिक्षण परिसंस्था उभारणे ही आमची दृष्टी आहे.",
-    "To create India’s most trusted Talent Recognition & Scholarship Platform.":
-      "भारताचे सर्वात विश्वासार्ह प्रतिभा ओळख आणि शिष्यवृत्ती व्यासपीठ निर्माण करणे.",
-    "To encourage every student to develop a daily learning habit.":
-      "प्रत्येक विद्यार्थ्याला दररोज शिकण्याची सवय लावण्यास प्रोत्साहित करणे.",
-    "To make quality competitive learning accessible to every student.":
-      "दर्जेदार स्पर्धात्मक शिक्षण प्रत्येक विद्यार्थ्यापर्यंत पोहोचवणे.",
-    "To recognize talent through a transparent and technology-driven evaluation system.":
-      "पारदर्शक आणि तंत्रज्ञान-आधारित मूल्यमापनाद्वारे प्रतिभेला ओळख देणे.",
-    "To empower students with knowledge, confidence and future-ready skills.":
-      "विद्यार्थ्यांना ज्ञान, आत्मविश्वास आणि भविष्योपयोगी कौशल्यांनी सक्षम करणे.",
-    "Expansion across Maharashtra through Franchise Network.":
-      "फ्रँचायझी नेटवर्कद्वारे महाराष्ट्रभर विस्तार.",
-    "Thousands of students participating in every 100-Day Challenge.":
-      "प्रत्येक १०० दिवसांच्या आव्हानात हजारो विद्यार्थ्यांचा सहभाग.",
-    "Advanced AI-powered learning and performance analytics.":
-      "प्रगत AI-सक्षम शिक्षण आणि कामगिरी विश्लेषण.",
-    "Mobile App & Student Learning Ecosystem.": "मोबाइल ॲप आणि विद्यार्थी शिक्षण परिसंस्था.",
-    "Parent Dashboard & Progress Tracking.": "पालक डॅशबोर्ड आणि प्रगतीचा मागोवा.",
-    "National Expansion across India.": "भारतभर राष्ट्रीय विस्तार.",
-    "New academic and skill-based competitions in the future.":
-      "भविष्यात नवीन शैक्षणिक आणि कौशल्य-आधारित स्पर्धा.",
-    "AI-Powered Learning": "AI-सक्षम शिक्षण",
-    "Performance Analytics": "कामगिरी विश्लेषण",
-    "Scholarships & Rewards": "शिष्यवृत्ती आणि बक्षिसे",
-    "Recognition & Awards": "सन्मान आणि पुरस्कार",
-    "Parent Dashboard": "पालक डॅशबोर्ड",
-    "Learn Every Day.": "दररोज शिका.",
-    "Compete Fairly.": "निष्पक्ष स्पर्धा करा.",
-    "Get Recognized.": "सन्मान मिळवा.",
-    "Earn Scholarships.": "शिष्यवृत्ती मिळवा.",
-    "Together, we are creating future achievers.":
-      "एकत्रितपणे आपण भविष्यातील यशस्वी विद्यार्थी घडवत आहोत.",
-    "TOPIQ follows a structured recognition system throughout the 100-Day Challenge. Students are recognized at Branch, District and Scholarship levels, ensuring continuous motivation and fair opportunities for all.":
-      "TOPIQ १०० दिवसांच्या आव्हानात संरचित सन्मान प्रणाली राबवते. शाखा, जिल्हा आणि शिष्यवृत्ती स्तरावर विद्यार्थ्यांचा गौरव केला जातो.",
-    "Rewarding commitment at every level": "प्रत्येक स्तरावरील प्रयत्नांचा गौरव",
-    "Earn recognition locally, progress through district rankings, and compete for national scholarship honours.":
-      "स्थानिक सन्मान मिळवा, जिल्हा क्रमवारीत प्रगती करा आणि राष्ट्रीय शिष्यवृत्तीसाठी स्पर्धा करा.",
-    "TOPIQ Talent Test is more than an educational program—it is a long-term education business opportunity designed to create value for students, parents and franchise partners.":
-      "TOPIQ टॅलेंट टेस्ट हा शैक्षणिक कार्यक्रमापेक्षा अधिक—विद्यार्थी, पालक आणि भागीदारांसाठी दीर्घकालीन व्यावसायिक संधी आहे.",
-    "As a TOPIQ Franchise Partner, you become a part of a growing education network committed to promoting learning, talent recognition and academic excellence across Maharashtra.":
-      "TOPIQ फ्रँचायझी भागीदार म्हणून आपण महाराष्ट्रभर शिक्षण, प्रतिभा ओळख आणि शैक्षणिक उत्कृष्टतेला चालना देणाऱ्या नेटवर्कचा भाग बनता.",
-    "Create opportunities for students while building a sustainable and impactful education network.":
-      "शाश्वत आणि प्रभावी शिक्षण नेटवर्क उभारत विद्यार्थ्यांसाठी संधी निर्माण करणे.",
-    "Create Impact. Build Success. Grow with a trusted education mission.":
-      "प्रभाव निर्माण करा. यश घडवा. विश्वासार्ह शिक्षण ध्येयासोबत वाढा.",
-    "TOPIQ believes that every student’s effort deserves appreciation. Recognition is provided throughout the entire 100-Day Challenge.":
-      "प्रत्येक विद्यार्थ्याचा प्रयत्न कौतुकास पात्र आहे. संपूर्ण १०० दिवसांच्या आव्हानात सन्मान दिला जातो.",
-    "Every Effort is Valued. Every Achievement is Celebrated.":
-      "प्रत्येक प्रयत्नाला मूल्य. प्रत्येक यशाचा उत्सव.",
-    "Award: Certificate + Memento": "पुरस्कार: प्रमाणपत्र + स्मृतिचिन्ह",
-    "TOPIQ Talent Test is designed according to the learning needs of students at different academic levels. Each group follows a dedicated syllabus, question pattern and difficulty level to ensure age-appropriate learning and fair competition.":
-      "TOPIQ टॅलेंट टेस्ट विविध शैक्षणिक स्तरांवरील विद्यार्थ्यांच्या गरजेनुसार तयार केली आहे. प्रत्येक गटासाठी स्वतंत्र अभ्यासक्रम, प्रश्नपद्धती आणि काठिण्य पातळी आहे.",
+    "Franchise Business Model": "फ्रँचायझी व्यवसाय मॉडेल",
+"Build Your Own Education Business with TOPIQ": "TOPIQ सोबत स्वतःचा शिक्षण व्यवसाय उभारा",
+"Partner with Purpose • Grow with Confidence": "उद्दिष्टपूर्ण भागीदारी • आत्मविश्वासाने प्रगती",
+"Franchise Requirements": "फ्रँचायझी आवश्यकता",
+"Office Space:": "कार्यालयीन जागा:",
+"Investment:": "गुंतवणूक:",
+"One-Time | Non-Refundable": "एकदाच | परत न मिळणारी",
+"Revenue Sharing": "महसूल वाटप",
+"Company": "कंपनी",
+"Franchise Partner": "फ्रँचायझी भागीदार",
+"Company Support": "कंपनीकडून सहाय्य",
+"Business Growth Opportunities": "व्यवसाय वाढीच्या संधी",
+"Legal Franchise Agreement": "कायदेशीर फ्रँचायझी करार",
+
+"Marketing & Branding Support": "मार्केटिंग व ब्रँडिंग सहाय्य",
+"Salary Support for 1 Branch Manager": "१ शाखा व्यवस्थापकासाठी वेतन सहाय्य",
+"Salary Support for 2 Sales Executives": "२ विक्री अधिकाऱ्यांसाठी वेतन सहाय्य",
+"Salary Support for 1 Receptionist cum Tele-Sales Executive": "१ रिसेप्शनिस्ट व टेली-सेल्स कार्यकारीसाठी वेतन सहाय्य",
+"AI-Powered Online Examination Platform": "AI-सक्षम ऑनलाइन परीक्षा प्लॅटफॉर्म",
+"Student Admission Management System": "विद्यार्थी प्रवेश व्यवस्थापन प्रणाली",
+"Website & Mobile App Support": "वेबसाइट व मोबाईल अॅप सहाय्य",
+"Complete Training & Operational Guidance": "संपूर्ण प्रशिक्षण व कार्यप्रणाली मार्गदर्शन",
+"Technical Support": "तांत्रिक सहाय्य",
+"Promotional Materials": "प्रचार साहित्य",
+"Digital Marketing Support": "डिजिटल मार्केटिंग सहाय्य",
+"Business Development Support": "व्यवसाय विकास सहाय्य",
+
+"Opportunity to build a trusted education brand in your region.": "आपल्या परिसरात विश्वासार्ह शैक्षणिक ब्रँड उभारण्याची संधी.",
+"Opportunity to Build a Strong Student Network": "मजबूत विद्यार्थी नेटवर्क तयार करण्याची संधी",
+"Long-Term & Scalable Business Model": "दीर्घकालीन व विस्तारयोग्य व्यवसाय मॉडेल",
+"Opportunity to Build a Trusted Education Brand": "विश्वासार्ह शैक्षणिक ब्रँड उभारण्याची संधी",
+"Continuous Support from TOPIQ Head Office": "TOPIQ मुख्य कार्यालयाकडून सतत सहाय्य",
+
+"Rights & Responsibilities": "हक्क व जबाबदाऱ्या",
+"Revenue Sharing Terms": "महसूल वाटपाच्या अटी",
+"Brand Usage Policy": "ब्रँड वापर धोरण",
+"Operational Guidelines": "कार्यपद्धती मार्गदर्शक तत्त्वे",
+"Training & Company Support": "प्रशिक्षण व कंपनी सहाय्य",
+"Confidentiality & Code of Conduct": "गोपनीयता व आचारसंहिता",
+"Renewal & Termination Terms": "नूतनीकरण व समाप्तीच्या अटी",
+"Other Terms & Conditions": "इतर अटी व शर्ती",
+
+"All franchise operations shall be governed strictly by the Legal Franchise Agreement.": "सर्व फ्रँचायझी कामकाज कायदेशीर फ्रँचायझी करारानुसारच चालवले जाईल.",
+"Be a Part of a Mission that": "या ध्येयाचा भाग बना जे",
+"Transforms Education": "शिक्षणात परिवर्तन घडवते",
+"and Builds Futures.": "आणि उज्ज्वल भविष्य घडवते.",
+
+"The Franchise Partner may appoint Admission Agents as per the company's approved policies to expand admissions and business operations.": "प्रवेश व व्यवसाय वाढवण्यासाठी कंपनीच्या मान्य धोरणांनुसार फ्रँचायझी भागीदार प्रवेश प्रतिनिधी नियुक्त करू शकतो.",
+
+"Every Franchise Partner shall execute a Legal Franchise Agreement with Balmitra Kids Private Limited before commencing operations.": "कामकाज सुरू करण्यापूर्वी प्रत्येक फ्रँचायझी भागीदाराने बालमित्र किड्स प्रायव्हेट लिमिटेडसोबत कायदेशीर फ्रँचायझी करार करणे आवश्यक आहे.",
+
+"TOPIQ Talent Test franchise centre": "TOPIQ टॅलेंट टेस्ट फ्रँचायझी केंद्र"
   },
+
   hi: {
     "TOPIQ Talent Test is not just a 100-day challenge—it is a long-term mission to transform the way students learn, compete and grow.":
       "TOPIQ टैलेंट टेस्ट केवल १०० दिनों की चुनौती नहीं—छात्रों के सीखने, प्रतिस्पर्धा करने और आगे बढ़ने के तरीके को बदलने का दीर्घकालीन मिशन है।",

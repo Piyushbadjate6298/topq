@@ -56,14 +56,34 @@ export default function Header() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
               >
-                {sectionNavigation.map(({ id, label }) => (
+                {sectionNavigation.map(({ id, path, label }) => (
                   <Link
                     role="menuitem"
-                    aria-current={activeSection === id ? "page" : undefined}
-                    className={activeSection === id ? "active" : ""}
-                    key={id}
-                    to={`/#${id}`}
-                    onClick={(event) => handleSectionClick(event, id)}
+                    aria-current={
+                      path
+                        ? location.pathname === path
+                          ? "page"
+                          : undefined
+                        : activeSection === id
+                          ? "page"
+                          : undefined
+                    }
+                    className={
+                      path
+                        ? location.pathname === path
+                          ? "active"
+                          : ""
+                        : activeSection === id
+                          ? "active"
+                          : ""
+                    }
+                    key={path || id}
+                    to={path || `/#${id}`}
+                    onClick={
+                      path
+                        ? closeMenu
+                        : (event) => handleSectionClick(event, id)
+                    }
                   >
                     {t(label)}
                   </Link>

@@ -7,6 +7,7 @@ import Recognition from "./sections/Recognition";
 import Scholarships from "./sections/Scholarships";
 import TalentTestHero from "./sections/TalentTestHero";
 import VisionRoadmap from "./sections/VisionRoadmap";
+import FranchiseBusinessModel from "../FranchiseBusinessModel";
 
 function SectionShell({ id, children }) {
   return (
@@ -36,6 +37,7 @@ export default function HomePage() {
       <SectionShell id={SECTION_IDS.learningGroups}>
         <LearningGroups />
       </SectionShell>
+      <FranchiseBusinessModel embedded />
       <JoinMovement />
     </div>
   );

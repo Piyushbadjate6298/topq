@@ -1,0 +1,31 @@
+.franchise-enquiry-page { max-width: 980px; margin: 0 auto; padding: 55px 20px 70px; }
+.franchise-enquiry-page header { text-align: center; margin-bottom: 28px; }
+.franchise-enquiry-page header span { color: var(--orange); font-weight: 900; text-transform: uppercase; }
+.franchise-enquiry-page h1 { margin: 7px 0; color: var(--navy); font: 700 clamp(38px, 6vw, 64px) Oswald; text-transform: uppercase; }
+.franchise-enquiry-page header p { color: #53637e; font-weight: 600; }
+.franchise-enquiry-page form {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 28px;
+  background: #fff; border: 1px solid #c8d7e8; border-radius: 20px; box-shadow: 0 18px 50px #06276818;
+}
+.franchise-enquiry-page label { color: var(--navy); font-size: 13px; font-weight: 800; }
+.franchise-enquiry-page input, .franchise-enquiry-page textarea {
+  width: 100%; max-width: 100%; margin-top: 6px; padding: 12px; border: 1px solid #afc0d5;
+  border-radius: 8px; font: 500 14px Inter; overflow-wrap: anywhere;
+}
+.franchise-enquiry-page textarea { min-height: 110px; resize: vertical; }
+.franchise-enquiry-page small { display: block; margin-top: 4px; color: #bd2f27; }
+.franchise-form-wide, .franchise-enquiry-page button, .franchise-form-notice { grid-column: 1/-1; }
+.franchise-enquiry-page button {
+  border: 0; border-radius: 9px; padding: 14px; background: var(--orange); color: #fff;
+  display: flex; justify-content: center; align-items: center; gap: 9px; font-weight: 900; cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+.franchise-enquiry-page button:hover { transform: translateY(-2px); box-shadow: 0 9px 20px #f45b0b35; }
+.franchise-enquiry-page button:active { transform: scale(.99); }
+.franchise-enquiry-page button svg { width: 19px; }
+.franchise-form-notice { margin: 0; padding: 12px; border-radius: 8px; background: #eaf7ee; color: #176c31; font-weight: 700; }
+@media (max-width: 650px) {
+  .franchise-enquiry-page { padding: 35px 12px 50px; }
+  .franchise-enquiry-page form { grid-template-columns: 1fr; padding: 18px; }
+  .franchise-form-wide, .franchise-enquiry-page button, .franchise-form-notice { grid-column: auto; }
+}

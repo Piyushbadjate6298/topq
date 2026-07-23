@@ -1,5 +1,11 @@
 export const ROUTES = {
   home: "/",
+  aboutTalentTest: "/about-talent-test",
+  examFormat: "/exam-format",
+  admissionAgent: "/admission-agent",
+  foundersMessage: "/founders-message",
+  franchiseBusinessModel: "/franchise-business-model",
+  franchiseEnquiry: "/franchise-enquiry",
   vision: "/vision",
   scholarships: "/scholarships",
   partner: "/partner",

@@ -25,25 +25,25 @@ export default function TalentTestHero() {
       <img className="hero-student right" src={rightStudent} alt="Student learning with TOPIQ" />
       <div className="hero-ribbon">“{t("Every Talent Deserves Recognition.")}”</div>
       <div className="hero-numbers">
-        <strong>
+        <strong className="hero-stat-blue">
           100<small>{t("Days")}</small>
         </strong>
         <strong>
           6000<small>MCQs</small>
         </strong>
         <span>
+          {t("Every Day")}
           <b>
             <FileBadge />
             60 MCQs
           </b>
-          {t("Every Day")}
         </span>
         <span>
+          {t("Daily")}
           <b>
             <Clock3 />
             40 {t("Minutes")}
           </b>
-          {t("Daily")}
         </span>
       </div>
       <div className="benefit-band">

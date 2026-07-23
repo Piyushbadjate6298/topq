@@ -912,6 +912,60 @@ footer nav a {
 .not-found p {
   margin-bottom: 30px;
 }
+.information-page {
+  background:
+    radial-gradient(circle at 10% 10%, #e8f3ff 0, transparent 30%),
+    linear-gradient(180deg, #f8fbff, #eef4fb);
+  padding: 42px 20px 64px;
+}
+.information-page__intro {
+  max-width: 1040px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+.information-page__intro h1 {
+  margin: 0;
+  color: var(--navy);
+  font: 700 clamp(34px, 5vw, 58px)/1.05 Oswald, Inter, sans-serif;
+  text-transform: uppercase;
+}
+.information-page__intro p {
+  max-width: 780px;
+  margin: 14px auto 0;
+  color: #40506d;
+  font-weight: 600;
+  line-height: 1.65;
+}
+.information-page__artwork {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid #c8d7e8;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 18px 50px #06276820;
+}
+.information-page__artwork img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.information-page__back {
+  width: fit-content;
+  margin: 24px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--navy);
+  font-weight: 800;
+}
+.information-page__back:hover {
+  color: var(--orange);
+}
+.information-page__back svg {
+  width: 20px;
+}
 @media (max-width: 1000px) {
   .desktop-nav,
   .nav-cta {
@@ -1038,6 +1092,24 @@ footer nav a {
   }
   .copy {
     grid-column: auto;
+  }
+  .information-page {
+    padding: 28px 10px 42px;
+  }
+  .information-page__intro h1 {
+    font-size: 32px;
+  }
+  .information-page__intro p {
+    font-size: 14px;
+  }
+  .information-page__artwork {
+    padding: 5px;
+    border-radius: 12px;
+    overflow-x: auto;
+  }
+  .information-page__artwork img {
+    min-width: 760px;
+    border-radius: 8px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1415,7 +1487,7 @@ footer nav a {
   z-index: 2;
   width: min(920px, 94%);
   margin-top: -2px;
-  border: 2px solid var(--orange);
+  border: 2px solid var(--blue);
   border-radius: 18px;
   background: #fff;
   display: grid;
@@ -1431,30 +1503,47 @@ footer nav a {
   border-right: 1px solid #e2a54b;
   line-height: 0.9;
 }
+
+/* 6000 - Navy */
+.hero-numbers strong:first-child {
+  color: var(--navy);
+}
+
+/* 6000 - Navy */
 .hero-numbers strong:nth-child(2) {
   color: var(--navy);
 }
 .hero-numbers small {
   display: block;
-  font: 800 24px Inter;
-  color: var(--navy);
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--orange);
   text-transform: uppercase;
 }
+
 .hero-numbers span {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  color: var(--orange);
-  font-weight: 900;
-  text-transform: uppercase;
+  font-family: Inter, sans-serif;
   font-size: 14px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--navy);
+  text-transform: uppercase;
 }
 .hero-numbers span b {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  color: var(--navy);
+  color: var(--orange);
   font-size: 20px;
 }
 .hero-numbers svg {
@@ -1673,12 +1762,28 @@ footer nav a {
   grid-template-columns: 1fr 1fr;
   gap: 11px;
 }
+.form-heading {
+  grid-column: 1/-1;
+  padding: 4px 0 8px;
+}
+.form-heading h4 {
+  margin: 0 0 5px;
+  color: var(--navy);
+  font-size: 19px;
+}
+.form-heading p {
+  margin: 0;
+  color: #5a6b85;
+  font-size: 12px;
+  line-height: 1.5;
+}
 .contact-card label {
   font-size: 11px;
   font-weight: 800;
   color: var(--navy);
 }
 .contact-card input,
+.contact-card select,
 .contact-card textarea {
   display: block;
   width: 100%;
@@ -1688,7 +1793,12 @@ footer nav a {
   margin-top: 4px;
   font: 500 13px Inter;
 }
-.contact-card label:has(textarea) {
+.contact-card select {
+  min-height: 38px;
+  background: #fff;
+  color: #344968;
+}
+.contact-card .form-wide {
   grid-column: 1/-1;
 }
 .contact-card textarea {
@@ -1701,6 +1811,7 @@ footer nav a {
   margin-top: 3px;
 }
 .contact-card button {
+  grid-column: 1/-1;
   border: 0;
   border-radius: 7px;
   background: var(--orange);
@@ -1717,6 +1828,7 @@ footer nav a {
   width: 18px;
 }
 .form-notice {
+  grid-column: 1/-1;
   margin: 0;
   padding: 8px;
   background: #eef8f0;
@@ -1832,7 +1944,7 @@ footer nav a {
   .contact-card form {
     grid-template-columns: 1fr;
   }
-  .contact-card label:has(textarea) {
+  .contact-card .form-wide {
     grid-column: auto;
   }
   .language-select {

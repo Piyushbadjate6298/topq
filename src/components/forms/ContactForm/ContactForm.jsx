@@ -2,27 +2,53 @@ import { useState } from "react";
 import { Send } from "lucide-react";
 import { useLanguage } from "../../../context/LanguageContext";
 import { prepareContactEnquiry } from "../../../services/contactService";
+import { sendStudentEnquiry } from "../../../services/emailService";
 import { validateContactForm } from "./contactFormValidation";
 
 export default function ContactForm() {
   const { t } = useLanguage();
   const [errors, setErrors] = useState({});
   const [notice, setNotice] = useState("");
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
-    const data = prepareContactEnquiry(event.currentTarget);
-    const nextErrors = validateContactForm(data, t);
-    setErrors(nextErrors);
+  const handleSubmit = async (event) => {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+
+  const data = prepareContactEnquiry(form);
+
+  const nextErrors = validateContactForm(data, t);
+
+  setErrors(nextErrors);
+
+  if (Object.keys(nextErrors).length) {
+    setNotice("");
+    return;
+  }
+
+  try {
+    setLoading(true);
+
+    await sendStudentEnquiry(data);
+
     setNotice(
-      Object.keys(nextErrors).length
-        ? ""
-        : t(
-            "Your details are valid. Online submission is not configured yet; " +
-              "please contact TOPIQ by email or phone."
-          )
+      t("Your enquiry has been submitted successfully. We will contact you soon.")
     );
-  };
+
+    form.reset();
+
+    setErrors({});
+  } catch (error) {
+    console.error(error);
+
+    setNotice(
+      t("Failed to submit enquiry. Please try again later.")
+    );
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <form className="student-enquiry-form" onSubmit={handleSubmit} noValidate>
@@ -126,9 +152,9 @@ export default function ContactForm() {
           placeholder={t("Share anything else you would like us to know")}
         />
       </label>
-      <button type="submit">
+      <button type="submit" disabled={loading}>
         <Send />
-        {t("Send Enquiry")}
+        {loading ? t("Sending...") : t("Send Enquiry")}
       </button>
       {notice && <p className="form-notice">{notice}</p>}
     </form>

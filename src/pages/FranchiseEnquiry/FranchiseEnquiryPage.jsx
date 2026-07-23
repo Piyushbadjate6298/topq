@@ -3,6 +3,7 @@ import { Send } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
 import { isValidEmail, isValidIndianPhone } from "../../utils/validation";
 import "./FranchiseEnquiryPage.css";
+import { sendFranchiseEnquiry } from "../../services/emailService";
 
 const fields = [
   ["fullName", "Full Name", "text"],
@@ -19,24 +20,56 @@ const fields = [
 export default function FranchiseEnquiryPage() {
   const { t } = useLanguage();
   const [notice, setNotice] = useState("");
+  const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState({});
 
-  const submit = (event) => {
-    event.preventDefault();
-    const data = Object.fromEntries(new FormData(event.currentTarget));
-    const next = {};
-    if (!data.fullName.trim()) next.fullName = t("Full name is required.");
-    if (!isValidIndianPhone(data.mobile)) {
-      next.mobile = t("Enter a valid 10-digit mobile number.");
-    }
-    if (!isValidEmail(data.email)) next.email = t("Enter a valid email address.");
-    setErrors(next);
+  const submit = async (event) => {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+
+  const data = Object.fromEntries(new FormData(form));
+
+  const next = {};
+
+  if (!data.fullName.trim())
+    next.fullName = t("Full name is required.");
+
+  if (!isValidIndianPhone(data.mobile))
+    next.mobile = t("Enter a valid 10-digit mobile number.");
+
+  if (!isValidEmail(data.email))
+    next.email = t("Enter a valid email address.");
+
+  setErrors(next);
+
+  if (Object.keys(next).length) {
+    setNotice("");
+    return;
+  }
+
+  try {
+    setLoading(true);
+
+    await sendFranchiseEnquiry(data);
+
     setNotice(
-      Object.keys(next).length
-        ? ""
-        : t("Thank you. Your franchise application details are ready to submit.")
+      t("Thank you! Your franchise enquiry has been submitted successfully.")
     );
-  };
+
+    form.reset();
+
+    setErrors({});
+  } catch (error) {
+    console.error(error);
+
+    setNotice(
+      t("Unable to submit your enquiry. Please try again.")
+    );
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <main className="franchise-enquiry-page">
@@ -67,9 +100,11 @@ export default function FranchiseEnquiryPage() {
             placeholder={t("Share your franchise goals and requirements")}
           />
         </label>
-        <button type="submit">
+        <button type="submit" disabled={loading}>
           <Send />
-          {t("Submit Franchise Application")}
+          {loading
+  ? t("Submitting...")
+  : t("Submit Franchise Application")}
         </button>
         {notice && <p className="franchise-form-notice">{notice}</p>}
       </form>
